@@ -5,8 +5,7 @@ import sys
 import random
 import eyed3
 from eyed3.id3.frames import ImageFrame
-import moviepy.editor as mp
-from moviepy.editor import *
+from moviepy import AudioFileClip
 import requests
 import shutil
 import os
