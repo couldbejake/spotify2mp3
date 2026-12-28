@@ -23,4 +23,5 @@ tekore>=5.0.1
 flask>=3.0.0
 Werkzeug>=3.0.0
 pytubefix>=7.0.0
+pyOpenSSL>=24.0.0
 decorator>=5.0.0

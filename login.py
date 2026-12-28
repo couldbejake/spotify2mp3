@@ -21,9 +21,9 @@ auths = {}  # Auth attempts. Stores data across spotify login
 flask_process = None
 
 cfg_filename = 'tekore_cfg.ini'
-app_host = "localhost"
+app_host = "127.0.0.1"
 app_port = 5000
-app_url = f'http://{app_host}:{app_port}'
+app_url = f'https://{app_host}:{app_port}'
 login_redirect_url = f'{app_url}/callback'
 
 client_prompt = f"""
@@ -158,7 +158,7 @@ def do_client_login():
 
 def start_flask():
     flask_app = app_factory()
-    flask_app.run(app_host, app_port)
+    flask_app.run(app_host, app_port, ssl_context='adhoc')
 
 def stop_flask():
     pid = os.getpid()
